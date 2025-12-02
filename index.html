@@ -1,0 +1,52 @@
+
+
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="./style.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="todo-app"> 
+        <div class="header-band"> </div>
+        
+        <h1 class="title">To-Do List</h1> 
+
+        <button class="sort-icon" id="sort-icon" aria-label="Siyahını çeşidlə"> 
+            <span class="sort-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+            </span>
+            <span class="sort-direction" id="sort-direction">↓</span>
+        </button>
+        
+        <div class="input-list-wrapper"> 
+            
+            <div class="input-header"> 
+                <input type="text" id="todo-input" class="todo-input">
+                <button class="clear-input-icon" id="clear-input" aria-label="Giriş sahəsini təmizlə">×</button>
+            </div>
+
+            <ul class="todo-list-items" id="todo-list">
+                </ul>
+        </div>
+
+        <div class="add-btn-container">
+            <button class="add-button" id="add-btn">
+                <span>+</span> Add
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
